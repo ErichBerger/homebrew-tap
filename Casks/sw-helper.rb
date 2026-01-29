@@ -3,7 +3,7 @@ cask "sw-helper" do
   name "sw-helper"
   desc "TUI helper for Shopware development"
   homepage "https://github.com/erichberger/sw-helper"
-  version "0.1.2"
+  version "0.1.3"
 
   livecheck do
     skip "Auto-generated on release."
@@ -15,12 +15,12 @@ cask "sw-helper" do
     on_intel do
       url "https://github.com/erichberger/sw-helper/releases/download/v#{version}/sw-helper_Darwin_x86_64.tar.gz",
         verified: "github.com/erichberger/sw-helper/"
-      sha256 "91ed96c3b6878387c590062a209eb6cb9a34231f9239287b8b28bcec24e37107"
+      sha256 "662554f088d0c3496becadc0cb6eee72c7f6241fee2660e7ee1d64d77bf5bb59"
     end
     on_arm do
       url "https://github.com/erichberger/sw-helper/releases/download/v#{version}/sw-helper_Darwin_arm64.tar.gz",
         verified: "github.com/erichberger/sw-helper/"
-      sha256 "6aeb7e8b1ffe7fefced2bd4f1b1ff9752f70bde8405cfadbf2cd86933d708afd"
+      sha256 "ef520fe85e1109c2f5d1be12287337439f6d223c932cf140c84233ad0f097232"
     end
   end
 
@@ -28,12 +28,12 @@ cask "sw-helper" do
     on_intel do
       url "https://github.com/erichberger/sw-helper/releases/download/v#{version}/sw-helper_Linux_x86_64.tar.gz",
         verified: "github.com/erichberger/sw-helper/"
-      sha256 "95a55db3f866656db7956dc737c93deaea8c91e03ab7a70e06fdebd323409d84"
+      sha256 "7451f8f3b2caad0b78be1acfa10af0551f99d64254373deedbd996e28246bdf3"
     end
     on_arm do
       url "https://github.com/erichberger/sw-helper/releases/download/v#{version}/sw-helper_Linux_arm64.tar.gz",
         verified: "github.com/erichberger/sw-helper/"
-      sha256 "49176622a3166ba779212139b7121d590c6067239978a96e282c5a8c064aabe4"
+      sha256 "40546de3b5b9510e82a26625bcc6437640ded2dc450532661eb68476a63c7a67"
     end
   end
 
